@@ -18,6 +18,8 @@
   - [Touch](DesignVR0028)
   - [Keyboard](DesignVR0029)
   - [Controller](DesignVR0030)
+  - [Head rotation](DesignVR0036)
+
 #### (C)amera
 - [FPS](DesignVR0031)
 - [TPS](DesignVR0032)
