@@ -6,9 +6,9 @@
 "Only Mainstream design"
 ## In VR Design
 ### Application
-- [Laboratoir](DesignVR40)
-- [Best of](DesignVR41)
-- [Painting](DesignVR42)
+- [Laboratory](DesignVR0040)
+- [Best of](DesignVR0041)
+- [Painting](DesignVR0042)
 
 ### CCC
 #### (C)haracter
