@@ -9,6 +9,20 @@
 - [HTC Vive+](Headset0006)
 ## Playstation
 - [PlayStation VR](Headset0007)
+
+## OSVR
+- [OSVR](Headset0023)
+
+## Star VR
+- [Star VR](Headset0024)
+
+## Day Dream VR
+- [Day Dream](Headset0020)
+## LG 360
+- [LG360 VR](Headset0021)
+
+
+
 ## Microsoft
 ### AR
 - [Hololens DK](Headset0008)
@@ -32,9 +46,15 @@
 ### The jungle
 -   
 
+## Avegant Glyph
+- [Avegnt Glyph](Headset0022)
+
 ## Apple 
 ![](https://media.giphy.com/media/JY5dig6xQ9S7u/giphy.gif)
 
 
-[Look for: All the reality headset on the market]()
-[Headset write-up Pattern](HeadsetPattern)
+#Random Link
+- [Top 10 Headest](https://heavy.com/tech/2015/07/best-vr-virtual-reality-headset-glasses-goggles-oculus-rift-specs-review/)
+
+[Look for: All the reality headset on the market]()     
+[Headset write-up Pattern](HeadsetPattern)    
