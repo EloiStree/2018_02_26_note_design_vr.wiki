@@ -1,4 +1,5 @@
 # Topic
+"Not counting design for not average devices"
 ## In VR Design
 ### CCC
 #### (C)haracter
@@ -47,7 +48,6 @@
   - [Tips & trick to Avoid](DesignVR0014)
   - [Challenging application](DesignVR0015)
 
-"Not counting design for not average devices"
 
 ## Your Design pages
 "Personal page of VR Design workshop"
