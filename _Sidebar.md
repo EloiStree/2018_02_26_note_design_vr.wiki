@@ -2,45 +2,48 @@
 ## In VR Design
 ### CCC
 #### (C)haracter
-- [Head](WIP)
-   - [Eyes](WIP)
-   - [Mouth](WIP)
-   - [Customization]()
-- [Hands](WIP)
-  - [Models](WIP)
-  - [Animation](WIP)
-  - [Pointing](WIP) 
-- [Body](WIP)
-  - [3D Scanned](WIP)
-  - [Inverse Kinematics](WIP) 
+- [Head](DesignVR0016)
+   - [Eyes](DesignVR0017)
+   - [Mouth](DesignVR0018)
+   - [Customization](DesignVR0019)
+- [Hands](DesignVR0020)
+  - [Models](DesignVR0021)
+  - [Animation](DesignVR0022)
+  - [Pointing](DesignVR0023) 
+- [Body](DesignVR0024)
+  - [3D Scanned](DesignVR0025)
+  - [Inverse Kinematics](DesignVR0026) 
 #### (C)ontrol
-- [Inputs](WIP)
-  - [Touch](WIP)
-  - [Keyboard](WIP)
-  - [Controller](WIP)
+- [Inputs](DesignVR0027)
+  - [Touch](DesignVR0028)
+  - [Keyboard](DesignVR0029)
+  - [Controller](DesignVR0030)
 #### (C)amera
-- FPS
-- TPS
-- Point of view
-- Asymmetrical
-- 360 Camera
+- [FPS](DesignVR0031)
+- [TPS](DesignVR0032)
+- [Point of view](DesignVR0033)
+- [Asymmetrical](DesignVR0034)
+- [360 Camera](DesignVR0035)
 
 ### Sound 
-- [Sound](WIP)
-  - [Spacial](WIP)
-  - [Voice](WIP)
+- [Sound](DesignVR0001)
+  - [Spacial](DesignVR0002)
+  - [Voice](DesignVR0003)
 ### Image rendering
 - Image rendering FOV
-  - [360 Classic](WIP)
-  - [360 Stereo](WIP)
-  - [180 Stereo](WIP)
-  - [360 & Mesh](WIP)
-
+  - [360 Classic](DesignVR0005)
+  - [360 Stereo](DesignVR0006)
+  - [180 Stereo](DesignVR0007)
+  - [360 & Mesh](DesignVR0008)
+- Camera
+  - [In Real life](DesignVR0009)
+  - [In Unity](DesignVR0010)
+  - [Matterport](DesignVR0011)
 ### Puck Challenge
-- [Make user puck](WIP)
-  - [Why it happen](WIP)
-  - [Tips & trick to Avoid](WIP)
-  - [Challenging application](WIP)
+- [Make user puck](DesignVR0012)
+  - [Why it happen](DesignVR0013)
+  - [Tips & trick to Avoid](DesignVR0014)
+  - [Challenging application](DesignVR0015)
 
 "Not counting design for not average devices"
 
