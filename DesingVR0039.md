@@ -4,3 +4,5 @@
 ## Interface
 ![](https://i.ytimg.com/vi/IAoDm2jwRG8/maxresdefault.jpg)
 
+## Detection
+![][https://prakruti.github.io/images/UI.png)
