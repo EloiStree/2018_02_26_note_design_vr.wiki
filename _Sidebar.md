@@ -1,6 +1,7 @@
 # Topic
 ## In VR Design
-### [Avatar]()
+### CCC
+#### (C)haracter
 - [Head](WIP)
    - [Eyes](WIP)
    - [Mouth](WIP)
@@ -12,10 +13,17 @@
 - [Body](WIP)
   - [3D Scanned](WIP)
   - [Inverse Kinematics](WIP) 
-### Control
+#### (C)ontrol
 - [Inputs](WIP)
   - [Keyboard](WIP)
   - [Controller](WIP)
+#### (C)amera
+- FPS
+- TPS
+- Point of view
+- Asymmetrical
+- 360 Camera
+
 ### Sound 
 - [Sound](WIP)
   - [Spacial](WIP)
