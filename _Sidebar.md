@@ -1,5 +1,5 @@
 # Topic
-"Not counting design for not average devices"
+"Only Mainstream design"
 ## In VR Design
 ### CCC
 #### (C)haracter
