@@ -1,18 +1,40 @@
 # Topic
 ## In VR Design
-- Head
- - Avatar
-   - Eyes
-   - Mouth
-- Hands
-  - 
-- Inputs
-  - Keyboard
-  - Controller
-  - 
-- Sound
-  - [Spacial]()
+### Body
+- [Head](WIP)
+ - [Avatar](WIP)
+   - [Eyes](WIP)
+   - [Mouth](WIP)
+   - [Customization]()
+- [Hands](WIP)
+  - [Models](WIP)
+  - [Animation](WIP)
+  - [Pointing](WIP) 
+- [Body](WIP)
+  - [3D Scanned](WIP)
+  - [Inverse Kinematics](WIP) 
+### Control
+- [Inputs](WIP)
+  - [Keyboard](WIP)
+  - [Controller](WIP)
+### Sound 
+- [Sound](WIP)
+  - [Spacial](WIP)
   - [Voice](WIP)
+### Image rendering
+- Image rendering FOV
+  - [360 Classic](WIP)
+  - [360 Stereo](WIP)
+  - [180 Stereo](WIP)
+  - [360 & Mesh](WIP)
+
+### Puck Challenge
+- [Make user puck](WIP)
+  - [Why it happen](WIP)
+  - [Tips & trick to Avoid](WIP)
+  - [Challenging application](WIP)
+
+"Not counting design for not average devices"
 
 ## Cool Design Stuff in VR
 "Personal page of VR Design workshop"
