@@ -5,6 +5,11 @@
 # Topic
 "Only Mainstream design"
 ## In VR Design
+### Application
+- [Laboratoir](DesignVR40)
+- [Best of](DesignVR41)
+- [Painting](DesignVR42)
+
 ### CCC
 #### (C)haracter
 - [Head](DesignVR0016)
@@ -55,6 +60,9 @@
   - [Tips & trick to Avoid](DesignVR0014)
   - [Challenging application](DesignVR0015)
 
+## On the market
+- [Headsets](HeadsetAll)
+- [Add-On](AddOnAll)
 
 ## Your Design pages
 "Personal page of VR Design workshop"
@@ -62,7 +70,4 @@
   - [Draft](StreeEloi000)
   - [Cool app](StreeEloi001)
 
-## On the market
-- [Headsets](HeadsetAll)
-- [Add-On](AddOnAll)
 
