@@ -1,8 +1,7 @@
 # Topic
 ## In VR Design
-### Body
+### [Avatar]()
 - [Head](WIP)
- - [Avatar](WIP)
    - [Eyes](WIP)
    - [Mouth](WIP)
    - [Customization]()
