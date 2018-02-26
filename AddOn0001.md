@@ -1,4 +1,4 @@
-https://www.redbull.com/int-en/merge-cube-augmented-reality-holograms
+[![](http://www.animationxpress.com/wp-content/uploads/2017/12/MergeCube.jpg)](https://www.redbull.com/int-en/merge-cube-augmented-reality-holograms)
 
 ## Cool stuffs
 ### Exemple
