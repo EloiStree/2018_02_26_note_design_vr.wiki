@@ -1,1 +1,1 @@
-[https://www.themarysue.com/wp-content/uploads/2014/08/9b899d312b5f520858afaf443ab3a499_large.jpg](https://www.themarysue.com/wp-content/uploads/2014/08/9b899d312b5f520858afaf443ab3a499_large.jpg)
+![https://www.themarysue.com/wp-content/uploads/2014/08/9b899d312b5f520858afaf443ab3a499_large.jpg](https://www.themarysue.com/wp-content/uploads/2014/08/9b899d312b5f520858afaf443ab3a499_large.jpg)
