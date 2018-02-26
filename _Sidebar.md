@@ -1,5 +1,5 @@
 # Workshop
-- [To experiment](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/projects/2)
+- [To Review](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/projects/2)
 
 # Topic
 "Only Mainstream design"
