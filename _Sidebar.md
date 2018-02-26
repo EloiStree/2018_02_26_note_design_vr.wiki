@@ -44,11 +44,11 @@
 
 "Not counting design for not average devices"
 
-## Cool Design Stuff in VR
+## Your Design pages
 "Personal page of VR Design workshop"
-- [StreeEloi](StreeEloi)
-  - 
-- Visual Feed back
+- [StreeEloi](StreeEloiHome)
+  - [Draft](StreeEloi000)
+  - [Cool app](StreeEloi001)
 
 ## On the market
 - [Headsets](HeadsetAll)
