@@ -1,2 +1,2 @@
 # Hand Pointing & Grabbing
-![](https://cdn-images-1.medium.com/max/1600/1*A9-pLXWmEOBdF8I29NUK5w.gif)
+![](https://codingchronicles.com/wp-content/uploads/2018/01/Teleport.jpg)
