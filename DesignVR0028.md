@@ -1,2 +1,2 @@
 # Input Touch
-![](https://s-media-cache-ak0.pinimg.com/originals/c4/f2/38/c4f238717d294b3fe754f6b76e52c478.jpg)
+![](https://s.aolcdn.com/dims-shared/dims3/GLOB/crop/1600x873+0+0/resize/1600x873!/format/jpg/quality/85/https://s.aolcdn.com/hss/storage/midas/c0c33b169f4884718120e6a73829c105/204666171/Oculus+Touch+gallery+18.jpg)
