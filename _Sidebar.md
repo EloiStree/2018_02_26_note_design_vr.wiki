@@ -26,6 +26,7 @@
   - [Keyboard](DesignVR0029)
   - [Controller](DesignVR0030)
   - [Head rotation](DesignVR0036)
+  - [Input feedback](DesingVR0039)
 
 #### (C)amera
 - [FPS](DesignVR0031)
